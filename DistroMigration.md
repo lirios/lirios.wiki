@@ -5,7 +5,7 @@ distributions how to make packages so that the new desktop
 will automatically replace both.
 
 * fluid: replaces qml-material, quickpaper
-* qmlos-shell: replaces hawaii-shell
+* qmlos-shell: replaces hawaii-shell, papyros-shell
 * qmlos-settings: replaces hawaii-system-preferences, papyros-settings
 * qmlos-workspace: replaces hawaii-workspace
 * libqmlos: replaces libhawaii, libpapyros
