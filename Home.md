@@ -1,3 +1,4 @@
 qmlOS is the merge of Hawaii and Papyros, an effort to make a fast, lightweight and easy to use Linux system based on modern technology.
 
+* [[Development and project management|Management]]
 * [[How to setup packages after the merge is official|DistroMigration]]
