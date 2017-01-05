@@ -1,8 +1,10 @@
-# 0.9.0 Release Announcement
+# Project Announcement
 
-We are proud to announce the immediate availability of Liri OS 0.9.0, the QtQuick and Wayland based system.
+We are proud to announce Liri, an OS and apps built with modern design and features.
 
-This is a preview release, the culmination of the merger between Hawaii and Papyros that has started around July 2016.
+Liri is a merge between [Hawaii](http://hawaiios.org), [Papyros](http://papyros.io) and the [Liri Project](https://github.com/liri-project).
+
+Along with the project we are proud to announce the immediate availability of Liri OS 0.9.0, the QtQuick and Wayland based system.  This is a preview release, the culmination of the merger between Hawaii and Papyros that has started around July 2016.
 
 ## Workflow changes
 
