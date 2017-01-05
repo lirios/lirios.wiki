@@ -1,5 +1,3 @@
-# Project Announcement
-
 We are proud to announce Liri, an OS and apps built with modern design and features.
 
 Liri is a merge between [Hawaii](http://hawaiios.org), [Papyros](http://papyros.io) and the [Liri Project](https://github.com/liri-project).
