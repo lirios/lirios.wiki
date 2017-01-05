@@ -1,8 +1,8 @@
 # Project management
 
-* GitHub issues on single repositories for detailed issue tracking
-* GitHub issues on the qmlos repository for general issue tracking and tasks
-* ZenHub for enhanced issue tracking with kanban approach
+* GitHub issues on each repository for detailed issue tracking
+* GitHub issues on the [lirios](https://github.com/lirios/lirios) repository for general issue tracking and tasks
+* ZenHub for enhanced issue tracking with Scrum/Kanban approach
 * Slack for team communication
 * Google Groups mailing list
 * Google Docs for big picture collaborative docs
