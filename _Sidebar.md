@@ -4,4 +4,4 @@
   * [Releases](Release-Announcements)
 * Development
   * [Management](Development-and-project-management)
-  * [Migration](DistroMigration)
+  * [Migration](Distro-Migration)
