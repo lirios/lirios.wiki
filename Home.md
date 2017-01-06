@@ -2,3 +2,6 @@ Liri OS is the merge of Hawaii and Papyros, an effort to make a fast, lightweigh
 
 * [[Development and project management|Development and project management]]
 * [[How to setup packages after the merge is official|DistroMigration]]
+
+Sub Project Wikis:
+* [Browser Wiki](https://github.com/lirios/browser/wiki/)
