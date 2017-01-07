@@ -5,10 +5,15 @@ distributions how to make packages so that the new desktop
 will automatically replace both.
 
 * fluid: replaces qml-material, quickpaper
-* qmlos-shell: replaces hawaii-shell, papyros-shell
-* qmlos-settings: replaces hawaii-system-preferences, papyros-settings
-* qmlos-workspace: replaces hawaii-workspace
-* libqmlos: replaces libhawaii, libpapyros
-* qmlos-appcenter: replaces papyros-appcenter
-* qmlos-files: replaces swordfish, papyros-files
-* qmlos-themes: replaces hawaii-icon-theme, hawaii-plymouth-theme, sddm-theme-hawaii, hawaii-widget-styles
+* liri-shell: replaces hawaii-shell, papyros-shell
+* liri-settings: replaces hawaii-system-preferences, papyros-settings
+* liri-workspace: replaces hawaii-workspace
+* vibe: replaces libhawaii, libpapyros
+* liri-appcenter: replaces papyros-appcenter
+* liri-files: replaces swordfish, papyros-files
+* liri-themes: replaces hawaii-plymouth-theme, sddm-theme-hawaii, hawaii-widget-styles
+* liri-wallpapers: replaces hawaii-wallpapers
+
+Defunct packages:
+
+* hawaii-icon-theme: Use paper-icon-theme instead
