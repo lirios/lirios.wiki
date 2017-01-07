@@ -1,10 +1,12 @@
 We are proud to announce Liri, an OS and apps built with modern design and features.
 
-Liri is a merge between [Hawaii](http://hawaiios.org), [Papyros](http://papyros.io) and the [Liri Project](https://github.com/liri-project).
+Liri is the merge between [Hawaii](http://hawaiios.org), [Papyros](http://papyros.io) and the [Liri Project](https://github.com/liri-project).
 
 Along with the project we are proud to announce the immediate availability of Liri OS 0.9.0, the QtQuick and Wayland based system.  This is a preview release, the culmination of the merger between Hawaii and Papyros that has started around July 2016.
 
-Development of Liri OS 0.10.0 has already been started, the release date planned is the first week of February 2017.
+Development of Liri OS 0.10.0 has already been started, the release date planned is the first week of February 2017. More on this later.
+
+Distributions that ships Hawaii and/or Papyros should read [how to migrate](https://github.com/lirios/lirios/wiki/Distro-Migration) their packages.
 
 ## Workflow changes
 
@@ -101,3 +103,15 @@ It is the continuation of [hawaii-workspace](https://github.com/hawaii-desktop/h
 * Screenshot application
 * Screencaster CLI application
 * Freedesktop.org menu definition
+
+### Themes
+
+[Repository](https://github.com/lirios/themes)
+
+The themes here provide a unified look and feel for GRUB, Plymouth and SDDM.
+
+### Wallpapers
+
+[Repository](https://github.com/lirios/wallpapers)
+
+Default wallpapers for Liri OS.
