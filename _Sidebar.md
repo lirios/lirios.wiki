@@ -5,3 +5,4 @@
 * Development
   * [Management](Development-and-project-management)
   * [Migration](Distro-Migration)
+  * [Wayland Issues](Wayland-Issues)
