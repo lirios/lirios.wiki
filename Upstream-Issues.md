@@ -2,8 +2,8 @@
 
 Wayland needs to address some issues before claiming feature parity with Xorg.
 
-* Change the keymap from another client such as Calamares, otherwise the user won't be able to test the keyboard layout during the installation.
-* Change the cursor theme on all clients from the compositor. Without this feature, we can at most change the cursor theme on Qt clients but not on other clients.
+* A client cannot change the keymap. This would be required to let Calamares change the keyboard layout, otherwise the user won't be able to test the keyboard layout during the installation.
+* A compositor cannot change the cursor theme on all clients. We can craft a solution only for Qt clients, but it won't work for other toolkits.
 
 # QtWayland
 
@@ -15,6 +15,10 @@ Qt 5.8.0 introduces QtWayland as an official module, finally the QtWaylandCompos
 # QtQuick Controls 2
 
 * Dialog buttons order is wrong for Material: https://bugreports.qt.io/browse/QTBUG-58060
+
+# QtWebEngine
+
+* Crashes on Wayland: https://bugreports.qt.io/browse/QTBUG-55384
 
 # Gtk+
 
