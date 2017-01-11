@@ -1,3 +1,5 @@
+This is a living document that lists issues from upstream projects that introduce problems to Liri OS and apps and whose resolution is not a Liri responsability.
+
 # Wayland
 
 Wayland needs to address some issues before claiming feature parity with Xorg.
