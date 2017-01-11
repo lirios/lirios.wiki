@@ -19,7 +19,7 @@ Qt 5.8.0 introduces QtWayland as an official module, finally the QtWaylandCompos
 
 # QtWebEngine
 
-* Crashes on Wayland: https://bugreports.qt.io/browse/QTBUG-55384
+* Crashes on Wayland, means that Liri Browser doesn't work on Wayland: https://bugreports.qt.io/browse/QTBUG-55384
 
 # Gtk+
 
