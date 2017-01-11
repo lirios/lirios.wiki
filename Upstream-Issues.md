@@ -11,6 +11,7 @@ Qt 5.8.0 introduces QtWayland as an official module, finally the QtWaylandCompos
 
 * Partial subsurface support: missing raise, lower and synchronization.
 * Missing xdg_shell v6 on the compositor.
+* D&D works only on one output: https://bugreports.qt.io/browse/QTBUG-55584?jql=reporter%20%3D%20currentUser()
 
 # QtQuick Controls 2
 
