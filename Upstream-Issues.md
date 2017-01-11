@@ -10,7 +10,7 @@ Wayland needs to address some issues before claiming feature parity with Xorg.
 Qt 5.8.0 introduces QtWayland as an official module, finally the QtWaylandCompositor framework is considered stable.  However it still lack a few features:
 
 * Partial subsurface support: missing raise, lower and synchronization.
-* Missing xdg_shell v6 on the compositor: https://codereview.qt-project.org/#/c/178677/
+* Missing xdg_shell v6 on the compositor, means that Gtk+ clients no long work: https://codereview.qt-project.org/#/c/178677/
 * D&D works only on one output: https://bugreports.qt.io/browse/QTBUG-55584
 
 # QtQuick Controls 2
