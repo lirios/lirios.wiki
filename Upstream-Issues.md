@@ -12,6 +12,10 @@ Qt 5.8.0 introduces QtWayland as an official module, finally the QtWaylandCompos
 * Partial subsurface support: missing raise, lower and synchronization.
 * Missing xdg_shell v6 on the compositor.
 
+# QtQuick Controls 2
+
+* Dialog buttons order is wrong for Material: https://bugreports.qt.io/browse/QTBUG-58060
+
 # Gtk+
 
 While Liri OS is focused on Qt applications, we still want compatibility with Gtk+ applications.
