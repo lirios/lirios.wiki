@@ -11,9 +11,12 @@ will automatically replace both.
 * vibe: replaces libhawaii, libpapyros
 * liri-appcenter: replaces papyros-appcenter
 * liri-files: replaces swordfish, papyros-files
-* liri-themes: replaces hawaii-plymouth-theme, sddm-theme-hawaii, hawaii-widget-styles
+* liri-themes: replaces hawaii-plymouth-theme, sddm-theme-hawaii
 * liri-wallpapers: replaces hawaii-wallpapers
+
+Special mention for greenisland that will be replaced by [liri-wayland](https://github.com/lirios/wayland) with Liri OS 0.10.
 
 Defunct packages:
 
 * hawaii-icon-theme: Use paper-icon-theme instead
+* hawaii-widget-styles: Styles are replaced by those shipped with QtQuick Controls 2
