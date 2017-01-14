@@ -2,6 +2,12 @@ We are proud to announce Liri, an OS and apps built with modern design and featu
 
 Liri is the merge between [Hawaii](http://hawaiios.org), [Papyros](http://papyros.io) and the [Liri Project](https://github.com/liri-project).
 
+Since we all have the same goals and share the same technology stack we decided to join forces and merge the three teams in order to pursuit the goal of making an OS and apps with modern design and features that do not get in your way.
+
+As a result, [Hawaii](http://hawaiios.org) and [Papyros](http://papyros.io) are now discontinued and continue under the name Liri OS.
+
+[qml-material](https://github.com/papyros/qml-material), the QtQuick Controls 1 Material framework, is no longer maintained. Its code was merged into [Fluid](https://github.com/lirios/fluid), our new framework based on QtQuick Controls 2.
+
 ## Workflow changes
 
 * We use the [Gitflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) workflow for development
