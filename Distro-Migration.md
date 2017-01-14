@@ -1,8 +1,8 @@
-# How to setup distro packages after the merge
+# How to package Liri OS for who packaged Hawaii and/or Papyros
 
-After the Hawaii and Papyros merge is complete we will tell
-distributions how to make packages so that the new desktop
-will automatically replace both.
+Liri OS is the merge between Hawaii and Papyros.
+
+Distributions that have packages Hawaii and/or Papyros will find here how the new packages map to the old ones so they can make the new packages replace the old ones for safe upgrades.
 
 * [fluid](https://github.com/lirios/fluid): replaces qml-material, quickpaper
 * [liri-shell](https://github.com/lirios/shell): replaces hawaii-shell, papyros-shell
