@@ -6,7 +6,9 @@ Since we all have the same goals and share the same technology stack we decided 
 
 As a result, [Hawaii](http://hawaiios.org) and [Papyros](http://papyros.io) are now discontinued and continue under the name Liri OS.
 
-[qml-material](https://github.com/papyros/qml-material), the QtQuick Controls 1 Material framework, is no longer maintained. Its code was merged into [Fluid](https://github.com/lirios/fluid), our new framework based on QtQuick Controls 2.
+[qml-material](https://github.com/papyros/qml-material), the Material framework developed by Papyros, is no longer maintained. It has been replaced by [Fluid](https://github.com/lirios/fluid) that is based on QtQuick Controls 2. Fluid still support Material Design and optionally Universal.
+
+As far as cross-platform apps are concerned we are 
 
 ## Workflow changes
 
