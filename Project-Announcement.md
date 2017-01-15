@@ -6,7 +6,11 @@ Since we all have the same goals and share the same technology stack we decided 
 
 As a result, [Hawaii](http://hawaiios.org) and [Papyros](http://papyros.io) are now discontinued and continue under the name Liri OS.
 
+Liri OS upcoming release is version 0.9.0 because it continues where [Hawaii](http://hawaiios.org) left off.
+
 [qml-material](https://github.com/papyros/qml-material), the Material framework developed by Papyros, is no longer maintained. It has been replaced by [Fluid](https://github.com/lirios/fluid) that is based on QtQuick Controls 2. Fluid still support Material Design and optionally Universal.
+
+[Green Island](https://github.com/greenisland/greenisland) the Wayland compositor will stick around for a little while, for Liri OS 0.9.0 to be precise. With Liri OS 0.10.0 we will replace it with the new [Wayland libraries](https://github.com/lirios/wayland). Patches to [Green Island](https://github.com/greenisland/greenisland) are no longer accepted at this point.
 
 Core apps such as Files, Terminal, AppCenter and Settings were ported to Fluid. Settings, in particular, got a UI revamp and more modules compared to the [Hawaii](http://hawaiios.org) and [Papyros](http://papyros.io) counterpart.
 
@@ -15,6 +19,11 @@ As far as cross-platform apps are concerned: Browser and Calculator were rewritt
 The OS is currently based on Arch Linux and at this time it doesn't support OSTree yet so more work in this area will be done during 2017.
 
 Many changes were done to our workflow, we employed [Gitflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) on all projects so you can always find the latest stable version on the `master` branch while work in progress changes are on `develop`.
+
+OS images and packages are not built automatically by a lightweight Golang program.
+We also have improved the Travis continuous integration for all repositories.
+
+The development team now communicates on a daily basis with Slack.
 
 Not all projects will be released together.
 * Frameworks and libraries such as Fluid, Vibe and QtAccountsService all have their own release schedule.
