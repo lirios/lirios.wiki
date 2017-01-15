@@ -21,7 +21,7 @@ The OS is currently based on Arch Linux and at this time it doesn't support OSTr
 Many changes were done to our workflow, we employed [Gitflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) on all projects so you can always find the latest stable version on the `master` branch while work in progress changes are on `develop`.
 
 OS images and packages are not built automatically by a lightweight Golang program.
-We also have improved the Travis continuous integration for all repositories.
+We also have improved the Travis continuous integration for all repositories, and the majority of them builds with both gcc and clang with clazy.
 
 The development team now communicates on a daily basis with Slack.
 
@@ -30,14 +30,3 @@ Not all projects will be released together.
 * OS related projects such as Shell, Workspace, Themes, Wallpapers and Settings (which often depends on changes to Workspace) all share the same release schedule.
 * Core apps such as Files, Terminal and AppCenter have an indipendent release schedule.
 * All cross-platform apps such as Browser, Calculator, Text, Player and Music have each their own release schedule.
-
-## Workflow changes
-
-* We use the [Gitflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) workflow for development
-
-## Infrastructure changes
-
-* All repositories have an Arch Linux based Travis continuous integration and run tests
-* Continuous integration builds with gcc and clang with clazy level 1, it also build Arch Linux packages and upload artifacts to Bintray
-* Continuous integration install Liri dependencies from artifacts uploaded to Bintray
-* Fast and lightweight [CI](https://github.com/lirios/ci) written in Go and running on our server, builds the Arch Linux packages archive and ISO images
