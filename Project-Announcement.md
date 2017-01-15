@@ -20,7 +20,7 @@ The OS is currently based on Arch Linux and at this time it doesn't support OSTr
 
 Many changes were done to our workflow, we employed [Gitflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) on all projects so you can always find the latest stable version on the `master` branch while work in progress changes are on `develop`.
 
-OS images and packages are not built automatically by a lightweight Golang program.
+OS images and packages are now built automatically by a lightweight Golang program.
 We also have improved the Travis continuous integration for all repositories, and the majority of them builds with both gcc and clang with clazy.
 
 The development team now communicates on a daily basis with Slack.
