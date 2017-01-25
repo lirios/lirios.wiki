@@ -16,6 +16,9 @@ Distributions that have packages Hawaii and/or Papyros will find here how the ne
 
 Special mention for [greenisland](https://github.com/greenisland/greenisland) that will be replaced by [liri-wayland](https://github.com/lirios/wayland) with Liri OS 0.10.
 
+Liri OS 0.9.0 requires Qt 5.7.
+Liri OS 0.10.0 will require Qt 5.8.
+
 Defunct packages:
 
 * hawaii-icon-theme: Use paper-icon-theme instead
