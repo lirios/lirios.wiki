@@ -2,7 +2,7 @@
 
 Liri OS is the merge between Hawaii and Papyros.
 
-Distributions that have packages Hawaii and/or Papyros will find here how the new packages map to the old ones so they can make the new packages replace the old ones for safe upgrades.
+Distributions that have packaged Hawaii and/or Papyros will find here how the new packages map to the old ones so they can make the new packages replace the old ones for safe upgrades.
 
 * [fluid](https://github.com/lirios/fluid): replaces qml-material, quickpaper
 * [liri-shell](https://github.com/lirios/shell): replaces hawaii-shell, papyros-shell
