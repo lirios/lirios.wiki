@@ -1,4 +1,4 @@
-# How to package Liri OS for who packaged Hawaii and/or Papyros
+# Liri OS packaging
 
 Liri OS is the merge between Hawaii and Papyros.
 
