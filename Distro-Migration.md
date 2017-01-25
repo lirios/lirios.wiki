@@ -22,4 +22,4 @@ Liri OS 0.10.0 will require Qt 5.8.
 Defunct packages:
 
 * hawaii-icon-theme: Use paper-icon-theme instead
-* hawaii-widget-styles: Styles are replaced by those shipped with QtQuick Controls 2
+* hawaii-widget-styles: Styles are replaced by those shipped with QtQuick Controls 2 by default
