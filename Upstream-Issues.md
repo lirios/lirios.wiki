@@ -19,6 +19,7 @@ Qt 5.8.0 introduces QtWayland as an official module, finally the QtWaylandCompos
 * Build failure with cmake due to duplicate target definition: https://bugreports.qt.io/browse/QTBUG-58491
   **FIXED, 5.8.1**
 * Third parties cannot create shell integrations: https://bugreports.qt.io/browse/QTBUG-58579
+  **FIXED, 5.8.1**
 
 # QtQuick Controls 2
 
