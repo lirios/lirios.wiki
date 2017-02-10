@@ -7,6 +7,10 @@ Wayland needs to address some issues before claiming feature parity with Xorg.
 * A client cannot change the keymap. This would be required to let Calamares change the keyboard layout, otherwise the user won't be able to test the keyboard layout during the installation.
 * A compositor cannot change the cursor theme on all clients. We can craft a solution only for Qt clients, but it won't work for other toolkits. This means that changing the cursor theme from Settings requires to restart the desktop.
 
+# QtDeclarative
+
+* QtQml and QtQuick cmake modules do not set private include dirs.
+
 # QtWayland
 
 Qt 5.8.0 introduces QtWayland as an official module, finally the QtWaylandCompositor framework is considered stable.  However it still lack a few features or has bugs that need to be fixed:
@@ -20,6 +24,7 @@ Qt 5.8.0 introduces QtWayland as an official module, finally the QtWaylandCompos
   **FIXED, 5.8.1**
 * Third parties cannot create shell integrations: https://bugreports.qt.io/browse/QTBUG-58579
   **FIXED, 5.8.1**
+* CMake module doesn't set private include dirs which means that we need build hacks: https://bugreports.qt.io/browse/QTBUG-56123
 
 # QtQuick Controls 2
 
