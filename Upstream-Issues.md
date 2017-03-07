@@ -10,6 +10,7 @@ Wayland needs to address some issues before claiming feature parity with Xorg.
 # QtDeclarative
 
 * QtQml and QtQuick cmake modules do not set private include dirs.
+* TextEdit doesn't update formats set by QSyntaxHighlighter correctly: https://bugreports.qt.io/browse/QTBUG-58092
 
 # QtWayland
 
