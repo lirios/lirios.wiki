@@ -9,3 +9,4 @@ There are core applications for Liri OS and cross-platform applications such as 
 
 Sub Project Wikis:
 * [Browser Wiki](https://github.com/lirios/browser/wiki/)
+* [Text Wiki](https://github.com/lirios/text/wiki/)
