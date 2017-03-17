@@ -42,3 +42,9 @@ Qt 5.8.0 introduces QtWayland as an official module, finally the QtWaylandCompos
 While Liri OS is focused on Qt applications, we still want compatibility with Gtk+ applications.
 
 * Bad app_id for Gtk+ apps: https://bugzilla.gnome.org/show_bug.cgi?id=769641
+
+# Snap Online Services
+* [build.snapcraft.io](https://build.snapcraft.io/) doesn't support organizations: https://github.com/canonical-ols/build.snapcraft.io/issues/132
+
+# Snapcraft
+* `qmake` plugin doesn't support choosing a custom Qt version: https://bugs.launchpad.net/snapcraft/+bug/1670146
