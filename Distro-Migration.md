@@ -13,11 +13,9 @@ Distributions that have packaged Hawaii and/or Papyros will find here how the ne
 * [liri-files](https://github.com/lirios/files): replaces swordfish, papyros-files
 * [liri-themes](https://github.com/lirios/themes): replaces hawaii-plymouth-theme, sddm-theme-hawaii
 * [liri-wallpapers](https://github.com/lirios/wallpapers): replaces hawaii-wallpapers
+* [liri-wayland](https://github.com/lirios/wayland): replaces greenisland
 
-Special mention for [greenisland](https://github.com/greenisland/greenisland) that will be replaced by [liri-wayland](https://github.com/lirios/wayland) with Liri OS 0.10.
-
-Liri OS 0.9.0 requires Qt 5.7.
-Liri OS 0.10.0 will require Qt 5.8.
+Liri OS 0.10.0 requires Qt 5.8.
 
 Defunct packages:
 
