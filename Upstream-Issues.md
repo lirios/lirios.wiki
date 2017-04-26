@@ -17,14 +17,14 @@ Wayland needs to address some issues before claiming feature parity with Xorg.
 Qt 5.8.0 introduces QtWayland as an official module, finally the QtWaylandCompositor framework is considered stable.  However it still lack a few features or has bugs that need to be fixed:
 
 * Compositor does not account for custom device pixel ratio: this is needed to make Liri OS work on HiDPI
-  **FIXED, 5.8.1**
+  **FIXED, 5.9.0**
 * Partial subsurface support: missing raise, lower and synchronization.
 * Missing xdg_shell v6 on the compositor, means that Gtk+ clients no long work: https://codereview.qt-project.org/#/c/178677/
 * D&D works only on one output: https://bugreports.qt.io/browse/QTBUG-55584
 * Build failure with cmake due to duplicate target definition: https://bugreports.qt.io/browse/QTBUG-58491
-  **FIXED, 5.8.1**
+  **FIXED, 5.9.0**
 * Third parties cannot create shell integrations: https://bugreports.qt.io/browse/QTBUG-58579
-  **FIXED, 5.8.1**
+  **FIXED, 5.9.0**
 * CMake module doesn't set private include dirs which means that we need build hacks: https://bugreports.qt.io/browse/QTBUG-56123
 
 # QtQuick Controls 2
