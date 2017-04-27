@@ -6,3 +6,4 @@
   * [Management](Development-and-project-management)
   * [Migration](Distro-Migration)
   * [Upstream Issues](Upstream-Issues)
+  * [Modularization](Modularization)
