@@ -26,6 +26,11 @@ Qt 5.8.0 introduces QtWayland as an official module, finally the QtWaylandCompos
 * Third parties cannot create shell integrations: https://bugreports.qt.io/browse/QTBUG-58579
   **FIXED, 5.9.0**
 * CMake module doesn't set private include dirs which means that we need build hacks: https://bugreports.qt.io/browse/QTBUG-56123
+  **IGNORED, we don't use CMake anymore**
+* No support for animated mouse cursors: http://bugreports.qt.io/browse/QTBUG-48181
+* Dropdown window closes on key press: https://bugreports.qt.io/browse/QTBUG-55403
+* Missing compose key support: https://bugreports.qt.io/browse/QTBUG-54792
+* Key repeat settings ignored: https://bugreports.qt.io/browse/QTBUG-55615
 
 # QtQuick Controls 2
 
