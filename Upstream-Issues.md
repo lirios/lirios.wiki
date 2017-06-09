@@ -45,6 +45,10 @@ Qt 5.8.0 introduces QtWayland as an official module, finally the QtWaylandCompos
 * Crashes on Nouveau: https://bugreports.qt.io/browse/QTBUG-41242
 * Crashes inside of a snap: https://github.com/lirios/browser/issues/39#issuecomment-284170968
 
+# Solid
+
+* udisks2 backend makes blocking dbus calls: https://bugs.kde.org/show_bug.cgi?id=380990
+
 # Gtk+
 
 While Liri OS is focused on Qt applications, we still want compatibility with Gtk+ applications.
