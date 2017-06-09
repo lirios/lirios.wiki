@@ -56,7 +56,7 @@ While Liri OS is focused on Qt applications, we still want compatibility with Gt
 * Bad app_id for Gtk+ apps: https://bugzilla.gnome.org/show_bug.cgi?id=769641
 
 # Snap Online Services
-* [build.snapcraft.io](https://build.snapcraft.io/) doesn't support organizations: https://github.com/canonical-ols/build.snapcraft.io/issues/132
+* [build.snapcraft.io](https://build.snapcraft.io/) doesn't respect publishing rights for shared snaps: https://github.com/canonical-websites/build.snapcraft.io/issues/799
 
 # Snapcraft
 * `qmake` plugin doesn't support choosing a custom Qt version: https://bugs.launchpad.net/snapcraft/+bug/1670146
