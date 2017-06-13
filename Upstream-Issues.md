@@ -1,5 +1,8 @@
 This is a living document that lists issues from upstream projects that introduce problems to Liri OS and apps and whose resolution is not a Liri responsability.
 
+# Qt
+* Qt*Config.cmake doesn't provide INCLUDE_DIRS for private headers (https://bugreports.qt.io/browse/QTBUG-37417)
+
 # Wayland
 
 Wayland needs to address some issues before claiming feature parity with Xorg.
