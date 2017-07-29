@@ -60,6 +60,7 @@ While Liri OS is focused on Qt applications, we still want compatibility with Gt
 
 # Snap Online Services
 * [build.snapcraft.io](https://build.snapcraft.io/) doesn't respect publishing rights for shared snaps: https://github.com/canonical-websites/build.snapcraft.io/issues/799
+* [build.snapcraft.io](https://build.snapcraft.io/) doesn't allow building from branches other than `master`: https://github.com/canonical-websites/build.snapcraft.io/issues/440
 
 # Snapcraft
 * `qmake` plugin doesn't support choosing a custom Qt version: https://bugs.launchpad.net/snapcraft/+bug/1670146
