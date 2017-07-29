@@ -64,3 +64,4 @@ While Liri OS is focused on Qt applications, we still want compatibility with Gt
 
 # Snapcraft
 * `qmake` plugin doesn't support choosing a custom Qt version: https://bugs.launchpad.net/snapcraft/+bug/1670146
+* Cannot use snaps as build dependencies: https://bugs.launchpad.net/snapcraft/+bug/1677974
