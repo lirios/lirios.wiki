@@ -83,3 +83,9 @@ good commit messages:
 ```sh
 ROOTDIR=$(pwd) repo forall -c 'git config commit.template $ROOTDIR/.commit-template'
 ```
+
+## Open the project
+
+Run `QtCreator` and open the master project file `~/lirios/lirios.qbs`.
+
+![Project](images/Contributor-Guide/Liri-QtCreator.png)
