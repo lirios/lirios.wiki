@@ -88,18 +88,16 @@ good commit messages:
 ROOTDIR=$(pwd) repo forall -c 'git config commit.template $ROOTDIR/.commit-template'
 ```
 
-## Open the project
+## Setup the environment
 
-Run `QtCreator` and open the master project file `~/lirios/lirios.qbs`.
-
-![Project](images/Contributor-Guide/Liri-QtCreator.png)
-
-Now create the installation root:
+Create the installation root:
 
 ```sh
 sudo mkdir /opt/liri
 sudo chown $USER:$USER /opt/liri
 ```
+
+The installation root is the directory where all files will be installed when building the Liri master project from QtCreator.
 
 Create a file with environment variables in case you want to run any Liri program from the terminal.
 Run your favorite text editor, write the following text and save it as `~/lenv`:
@@ -122,3 +120,33 @@ Every time you open a new terminal and want to run a Liri program you need to se
 ```sh
 source ~/lenv
 ```
+
+## Open the project
+
+Run `QtCreator` and open the master project file `~/lirios/lirios.qbs`.
+
+![Project](images/Contributor-Guide/Liri-QtCreator.png)
+
+Click on the "Projects" button and setup the build, this needs to be done only the first time.
+
+![Build setup](images/Contributor-Guide/Liri-QtCreator-Setup.png)
+
+Set the build directory to whatever you want, just make sure you have access to the directory:
+
+![Build directory](images/Contributor-Guide/Liri-QtCreator-Setup-BuildDir.png)
+
+Make sure the build steps are configured like in this screenshot:
+
+![Build steps](images/Contributor-Guide/Liri-QtCreator-Setup-BuildSteps.png)
+
+Especially the installation root:
+
+![Build steps](images/Contributor-Guide/Liri-QtCreator-Setup-InstallRoot.png)
+
+If you don't want to run all the unit tests during the build leave `projects.Liri.autotestEnabled:false` in the "Properties" field like in the screenshots, otherwise set it to `projects.Liri.autotestEnabled:true`.
+
+Now create a custom build step like this:
+
+![Build steps](images/Contributor-Guide/Liri-QtCreator-Setup-InstallRoot.png)
+
+The custom build step will compile the settings schemas so it must be there.
