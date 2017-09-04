@@ -11,6 +11,10 @@ Source code is managed with [git](https://git-scm.com/) and we use the [git flow
 
 With Google's [repo](https://source.android.com/source/using-repo) command you can download all the projects at once and open them from QtCreator.
 
+## Prerequisites
+
+In this guide we assume that you are using the `bash` shell and QtCreator 4.3.0 or greater.
+
 ## Download sources and prepare for the development
 
 ### Install repo
@@ -89,3 +93,32 @@ ROOTDIR=$(pwd) repo forall -c 'git config commit.template $ROOTDIR/.commit-templ
 Run `QtCreator` and open the master project file `~/lirios/lirios.qbs`.
 
 ![Project](images/Contributor-Guide/Liri-QtCreator.png)
+
+Now create the installation root:
+
+```sh
+sudo mkdir /opt/liri
+sudo chown $USER:$USER /opt/liri
+```
+
+Create a file with environment variables in case you want to run any Liri program from the terminal.
+Run your favorite text editor, write the following text and save it as `~/lenv`:
+
+```sh
+LIRIDIR=/opt/liri
+
+export LD_LIBRARY_PATH=$LIRIDIR/lib:$LD_LIBRARY_PATH
+export XDG_DATA_DIRS=$LIRIDIR/share:/usr/local/share:/usr/share:~/.local/share:~/.local/share/flatpak/exports/share
+export XDG_CONFIG_DIRS=$LIRIDIR/etc/xdg:/etc/xdg
+export QT_PLUGIN_PATH=$LIRIDIR/lib/plugins
+export QML2_IMPORT_PATH=$LIRIDIR/lib/qml:$QML2_IMPORT_PATH
+export PKG_CONFIG_PATH=$LIRIDIR/lib/pkgconfig:$PKG_CONFIG_PATH
+export PATH=$LIRIDIR/bin:$PATH
+#export QT_XCB_GL_INTEGRATION=xcb_egl  # uncomment this if you are not using the NVIDIA proprietary driver
+```
+
+Every time you open a new terminal and want to run a Liri program you need to set the environment variables with:
+
+```sh
+source ~/lenv
+```
