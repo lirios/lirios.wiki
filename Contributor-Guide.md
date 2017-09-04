@@ -2,7 +2,7 @@ Liri apps and libraries are built using [Qt](https://www.qt.io/).
 
 The IDE of choice is [QtCreator](https://www.qt.io/ide/) a cross-platform IDE dedicated to development with Qt.
 
-All projects use the Qbs build system, a new build system that is much easier to use to qmake or CMake.
+All projects use the Qbs build system, a new build system that is much easier to use compared to qmake or CMake.
 If you want to learn more, please read the [Qbs manual](http://doc.qt.io/qbs/index.html),
 especially the [setup guide](http://doc.qt.io/qbs/configuring.html) and how to install artifacts
 from the [installation guide](http://doc.qt.io/qbs/installing-files.html).
