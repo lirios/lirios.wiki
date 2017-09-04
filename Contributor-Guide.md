@@ -147,6 +147,6 @@ If you don't want to run all the unit tests during the build leave `projects.Lir
 
 Now create a custom build step like this:
 
-![Build steps](images/Contributor-Guide/Liri-QtCreator-Setup-InstallRoot.png)
+![Build steps](images/Contributor-Guide/Liri-QtCreator-Setup-CustomBuildStep.png)
 
 The custom build step will compile the settings schemas so it must be there.
