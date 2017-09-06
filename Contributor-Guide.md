@@ -93,8 +93,7 @@ ROOTDIR=$(pwd) repo forall -c 'git config commit.template $ROOTDIR/.commit-templ
 Create the installation root:
 
 ```sh
-sudo mkdir /opt/liri
-sudo chown $USER:$USER /opt/liri
+sudo mkdir ~/.opt/liri
 ```
 
 The installation root is the directory where all files will be installed when building the Liri master project from QtCreator.
@@ -103,7 +102,7 @@ Create a file with environment variables in case you want to run any Liri progra
 Run your favorite text editor, write the following text and save it as `~/lenv`:
 
 ```sh
-LIRIDIR=/opt/liri
+LIRIDIR=~/.opt/liri
 
 export LD_LIBRARY_PATH=$LIRIDIR/lib:$LD_LIBRARY_PATH
 export XDG_DATA_DIRS=$LIRIDIR/share:/usr/local/share:/usr/share:~/.local/share:~/.local/share/flatpak/exports/share
@@ -142,6 +141,8 @@ Make sure the build steps are configured like in this screenshot:
 Especially the installation root:
 
 ![Build steps](images/Contributor-Guide/Liri-QtCreator-Setup-InstallRoot.png)
+
+Remember to replace `/home/plfiorini` to your actual home directory.
 
 If you don't want to run all the unit tests during the build leave `projects.Liri.autotestEnabled:false` in the "Properties" field like in the screenshots, otherwise set it to `projects.Liri.autotestEnabled:true`.
 
