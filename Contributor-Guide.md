@@ -151,3 +151,28 @@ Now create a custom build step like this:
 ![Build steps](images/Contributor-Guide/Liri-QtCreator-Setup-CustomBuildStep.png)
 
 The custom build step will compile the settings schemas so it must be there.
+
+## Update sources
+
+New repositories might be added to the manifest or new commits are pushed to existing repositories, so from time to time you need to fetch updated versions.
+
+Make sure all your changes are either committed or stashed and run:
+
+```sh
+cd ~/lirios
+repo sync
+```
+
+Make sure the branch is checked out and all submodules are updated:
+
+```sh
+repo forall -c 'git checkout $REPO_RREV'
+repo forall -c 'git submodule update --init --recursive'
+```
+
+Now set git to use the commit template that will help you write
+good commit messages:
+
+```sh
+ROOTDIR=$(pwd) repo forall -c 'git config commit.template $ROOTDIR/.commit-template'
+```
