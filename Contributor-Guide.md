@@ -93,7 +93,7 @@ ROOTDIR=$(pwd) repo forall -c 'git config commit.template $ROOTDIR/.commit-templ
 Create the installation root:
 
 ```sh
-sudo mkdir ~/.opt/liri
+mkdir ~/.opt/liri
 ```
 
 The installation root is the directory where all files will be installed when building the Liri master project from QtCreator.
