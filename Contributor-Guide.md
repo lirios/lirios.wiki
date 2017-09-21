@@ -19,6 +19,16 @@ In this guide we assume that you are using the `bash` shell and QtCreator 4.3.0 
 
 ### Install repo
 
+Your Linux distribution might have `repo` available, check in their repositories.
+
+We know Arch Linux has got the package, if you are using it just:
+
+```sh
+sudo pacman -S repo
+```
+
+If you are using another distribution and it doesn't have a package available, follow these instructions:
+
 1. Create ~/bin/ subdirectory, include it in PATH, and then switch to it by executing the following commands:
 
 ```sh
@@ -38,7 +48,7 @@ curl http://commondatastorage.googleapis.com/git-repo-downloads/repo > ~/bin/rep
 chmod a+x ~/bin/repo
 ```
 
-4. Create a new directory for Liri and then switch to it by executing the following commands:
+Now create a new directory for Liri and then switch to it by executing the following commands:
 
 ```sh
 mkdir ~/lirios
