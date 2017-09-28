@@ -152,7 +152,7 @@ Especially the installation root:
 
 ![Build steps](images/Contributor-Guide/Liri-QtCreator-Setup-InstallRoot.png)
 
-Remember to replace `/home/plfiorini` to your actual home directory.
+Remember to replace `/home/tim` to your actual home directory.
 
 If you don't want to run all the unit tests during the build leave `projects.Liri.autotestEnabled:false` in the "Properties" field like in the screenshots, otherwise set it to `projects.Liri.autotestEnabled:true`.
 
