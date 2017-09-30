@@ -15,6 +15,7 @@ Wayland needs to address some issues before claiming feature parity with Xorg.
 * QtQml and QtQuick cmake modules do not set private include dirs.
 * TextEdit doesn't correctly update formats set by QSyntaxHighlighter: https://bugreports.qt.io/browse/QTBUG-58092
 * Crash in QQuickWindow::mouseGrabberItem() in Qt 5.9/5.9.1: https://bugreports.qt.io/browse/QTBUG-61434
+* ListView with transitions does not always position delegates properly: https://bugreports.qt.io/browse/QTBUG-62148
 
 # QtWayland
 
