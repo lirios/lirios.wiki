@@ -23,6 +23,7 @@ Qt 5.8.0 introduces QtWayland as an official module, finally the QtWaylandCompos
 * Dropdown window closes on key press: [QTBUG-55403](https://bugreports.qt.io/browse/QTBUG-55403)
 * Missing compose key support: [QTBUG-54792](https://bugreports.qt.io/browse/QTBUG-54792)
 * Key repeat settings ignored: [QTBUG-55615](https://bugreports.qt.io/browse/QTBUG-55615)
+* Compose key not working: [QTBUG-54792](https://bugreports.qt.io/browse/QTBUG-54792)
 
 # QtQuick Controls 2
 
