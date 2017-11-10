@@ -29,7 +29,7 @@ Clients are blurry on HiDPI. See this IRC conversation:
 # QtDeclarative
 
 * TextEdit doesn't correctly update formats set by QSyntaxHighlighter: [QTBUG-58092](https://bugreports.qt.io/browse/QTBUG-58092)
-* Crash in QQuickWindow::mouseGrabberItem() in Qt 5.9/5.9.1: [QTBUG-61434](https://bugreports.qt.io/browse/QTBUG-61434)
+* Crash in QQuickWindow::mouseGrabberItem() in Qt 5.9/5.9.1: [QTBUG-61434](https://bugreports.qt.io/browse/QTBUG-61434) **FIXED IN 5.9.3, UNCONFIRMED**
 * ListView with transitions does not always position delegates properly: [QTBUG-62148](https://bugreports.qt.io/browse/QTBUG-62148)
 
 # QtWayland
