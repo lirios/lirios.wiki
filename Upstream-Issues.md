@@ -67,6 +67,8 @@ While Liri OS is focused on Qt applications, we still want compatibility with Gt
 
 # Snap Online Services
 * [build.snapcraft.io](https://build.snapcraft.io/) doesn't respect publishing rights for shared snaps: [#799](https://github.com/canonical-websites/build.snapcraft.io/issues/799)
+* Builds fail when using 'build-snaps' as build dependencies [1730376](https://bugs.launchpad.net/launchpad-buildd/+bug/1730376)
+* Proxy token lifetime for launchpad-buildd is limited [1709678](https://bugs.launchpad.net/rutabaga/+bug/1709678)
 
 # Snapcraft
 
