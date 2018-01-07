@@ -1,7 +1,6 @@
 * [Home](Home)
 * Project
   * [Announcement](Project-Announcement)
-  * [Releases](Release-Announcements)
 * Development
   * [Management](Development-and-project-management)
   * [Contributor Guide](Contributor-Guide)
