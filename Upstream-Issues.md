@@ -46,8 +46,6 @@ Qt 5.8.0 introduces QtWayland as an official module, finally the QtWaylandCompos
 
 # QtQuick Controls 2
 
-* Dialog buttons order is wrong for Material: [QTBUG-58060](https://bugreports.qt.io/browse/QTBUG-58060)
-  **PARTIALLY FIXED, 5.9.0**
 * Roboto doesn't support all languages, should fallback to Noto: [QTBUG-59579](https://bugreports.qt.io/browse/QTBUG-59579)
 
 # QtWebEngine
